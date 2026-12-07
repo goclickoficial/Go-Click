@@ -1,0 +1,6 @@
+{
+  "name": "GoClick — Totens & experiências em eventos",
+  "description": "Aluguel de Totem Fotográfico Retrô com fotos ilimitadas, impressão instantânea 10x15 cm em alta definição e compartilhamento digital na hora via QR Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
